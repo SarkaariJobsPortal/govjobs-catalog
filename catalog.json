@@ -1,76 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T03:41:49Z",
-  "sourceRun": "govjobs-catalog-2026-11-30-live-scheduled",
+  "generatedAt": "2026-12-03T21:43:50Z",
+  "sourceRun": "govjobs-catalog-2026-12-03-live-scheduled",
   "jobs": [
-    {
-      "id": "teaching-bihar-public-service-commission-bihar-teacher-recruitment-2026-notificat-unknown",
-      "title": "Bihar Teacher Recruitment 2026 Notification Out for 46,595 Vacancies- BPSC TRE 4.0 Apply Online",
-      "organization": "Bihar Public Service Commission",
-      "sector": [
-        "TEACHING"
-      ],
-      "jobType": [
-        "TEACHING"
-      ],
-      "qualification": "CTET/STET qualified",
-      "requiredLevel": null,
-      "disciplines": [
-        "ANY"
-      ],
-      "disciplineMode": "ANY",
-      "allowedLevels": [],
-      "location": [
-        "Bihar"
-      ],
-      "isAllIndia": false,
-      "salary": null,
-      "vacancies": 46595,
-      "applicationStart": null,
-      "applicationEnd": null,
-      "status": "UNKNOWN_DEADLINE",
-      "sourceUrl": "https://exampathindia.com/bihar-teacher-recruitment",
-      "officialUrl": null,
-      "sourceType": "UNKNOWN",
-      "notificationNumber": null,
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
-      "minExperienceYears": null,
-      "experienceText": null
-    },
-    {
-      "id": "state-bihar-public-service-commission-bpsc-aedo-notification-2026-27-out-bpsc--2026-12",
-      "title": "BPSC AEDO Notification 2026-27 Out, Apply Online For 935 Vacancies",
-      "organization": "Bihar Public Service Commission",
-      "sector": [
-        "STATE"
-      ],
-      "jobType": [
-        "OFFICER"
-      ],
-      "qualification": null,
-      "requiredLevel": null,
-      "disciplines": [],
-      "disciplineMode": "UNKNOWN",
-      "allowedLevels": [],
-      "location": [
-        "Bihar"
-      ],
-      "isAllIndia": false,
-      "salary": null,
-      "vacancies": 935,
-      "applicationStart": "2026-12-01",
-      "applicationEnd": "2026-12-31",
-      "status": "ANNOUNCED",
-      "sourceUrl": "https://testbook.com/news/bpsc-aedo-notification-2026",
-      "officialUrl": null,
-      "sourceType": "AGGREGATOR",
-      "notificationNumber": "16/2026",
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
-      "minExperienceYears": null,
-      "experienceText": null
-    },
     {
       "id": "ssc-ssc-ssc-mts-recruitment-2026-apply-online-va-unknown",
       "title": "SSC MTS Recruitment 2026: Apply Online, Vacancy & Eligibility",
@@ -100,61 +32,53 @@
       "officialUrl": null,
       "sourceType": "UNKNOWN",
       "notificationNumber": null,
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "railway-railway-recruitment-cell-central-railway-rrc-cr-rrc-cr-apprentice-recruitment-2026-notif-2026-12",
-      "title": "RRC CR Apprentice Recruitment 2026 Notification OUT: Apply Online for 2861 Posts; Check Eligibility & Direct Link Here",
-      "organization": "Railway Recruitment Cell, Central Railway (RRC CR)",
+      "id": "ssc-delhi-subordinate-services-selection-board-dsssb-dsssb-mts-apply-online-2026-application--2026-12",
+      "title": "DSSSB MTS Apply Online 2026, Application Form, Last Date and Registration Link",
+      "organization": "Delhi Subordinate Services Selection Board (DSSSB)",
       "sector": [
-        "RAILWAY"
+        "SSC"
       ],
       "jobType": [
-        "TECHNICAL"
+        "CLERICAL"
       ],
-      "qualification": "Class 10 and ITI certificate in relevant trade",
-      "requiredLevel": "ITI",
+      "qualification": null,
+      "requiredLevel": null,
       "disciplines": [],
       "disciplineMode": "UNKNOWN",
-      "allowedLevels": [
-        "ITI"
-      ],
-      "location": [
-        "Mumbai",
-        "Bhusawal",
-        "Pune",
-        "Nagpur",
-        "Solapur"
-      ],
-      "isAllIndia": false,
+      "allowedLevels": [],
+      "location": [],
+      "isAllIndia": null,
       "salary": null,
-      "vacancies": 2861,
-      "applicationStart": "2026-11-03",
-      "applicationEnd": "2026-12-02",
+      "vacancies": 1075,
+      "applicationStart": "2026-11-12",
+      "applicationEnd": "2026-12-11",
       "status": "OPEN",
-      "sourceUrl": "https://www.jagranjosh.com/articles/rrc-cr-apprentice-recruitment-2026-notification-out-apply-online-for-posts-check-eligibility-and-other-details-1800018662-1",
+      "sourceUrl": "https://www.pw.live/ssc/exams/dsssb-mts-apply-online-2026",
       "officialUrl": null,
       "sourceType": "UNKNOWN",
-      "notificationNumber": "RRC/CR/AA/2026",
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
+      "notificationNumber": "06/2026",
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "railway-railway-recruitment-cell-rrc-northern-railway-railway-rrc-nr-apprentice-recruitment-20-2026-12",
-      "title": "Railway RRC NR Apprentice Recruitment 2026 Out for 4,651 Posts, Apply Online",
-      "organization": "Railway Recruitment Cell (RRC), Northern Railway",
+      "id": "railway-org-railway-rrc-nr-delhi-apprentice-recruitm-2026-12",
+      "title": "Railway RRC NR Delhi Apprentice Recruitment 2026 Online Form Live: 4651 Posts Apply Now",
+      "organization": null,
       "sector": [
         "RAILWAY"
       ],
       "jobType": [
         "TECHNICAL"
       ],
-      "qualification": "10th Pass (Minimum 50% Marks) + ITI in Relevant Trade",
+      "qualification": "Passed Class 10th (High School) with 50% Marks with ITI in Related Trade.",
       "requiredLevel": "CLASS_10",
       "disciplines": [],
       "disciplineMode": "UNKNOWN",
@@ -162,78 +86,219 @@
         "ITI",
         "CLASS_10"
       ],
-      "location": [],
-      "isAllIndia": null,
+      "location": [
+        "Delhi"
+      ],
+      "isAllIndia": false,
       "salary": null,
       "vacancies": 4651,
       "applicationStart": "2026-11-11",
       "applicationEnd": "2026-12-11",
       "status": "OPEN",
-      "sourceUrl": "https://www.freejobalert.com/articles/rrc-nr-recruitment-2026-act-apprentice-3079404",
-      "officialUrl": null,
-      "sourceType": "AGGREGATOR",
-      "notificationNumber": "RRC/NR/03/2026/Act Apprentice",
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
-      "minExperienceYears": null,
-      "experienceText": null
-    },
-    {
-      "id": "railway-konkan-railway-corporation-limited-konkan-railway-recruitment-2026-apply-on-unknown",
-      "title": "Konkan Railway Recruitment 2026 - Apply Online for 201 JE, ALP, Technician & Other Posts",
-      "organization": "Konkan Railway Corporation Limited",
-      "sector": [
-        "RAILWAY"
-      ],
-      "jobType": [
-        "TECHNICAL",
-        "OFFICER",
-        "FIELD"
-      ],
-      "qualification": "Varies by post: 10th Pass / ITI / Diploma / Graduation / B.E./B.Tech as applicable",
-      "requiredLevel": "CLASS_10",
-      "disciplines": [
-        "ENG"
-      ],
-      "disciplineMode": "SPECIFIC",
-      "allowedLevels": [
-        "BACHELOR",
-        "DIPLOMA",
-        "ITI",
-        "CLASS_10"
-      ],
-      "location": [
-        "Maharashtra",
-        "Goa",
-        "Karnataka"
-      ],
-      "isAllIndia": false,
-      "salary": null,
-      "vacancies": 201,
-      "applicationStart": "2026-08-01",
-      "applicationEnd": null,
-      "status": "UNKNOWN_DEADLINE",
-      "sourceUrl": "https://govtjobguru.in/jobs/konkan-railway-recruitment-2026-apply-online-for-201-je-alp-technician-other-posts",
+      "sourceUrl": "https://www.resultbharat.com/RRC-NR-Delhi-Apprentice-2026.html",
       "officialUrl": null,
       "sourceType": "UNKNOWN",
-      "notificationNumber": "CO/P-R/02/2026",
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "defence-indian-air-force-afcat-1-notification-2026-27-out-for-284-2026-12",
-      "title": "AFCAT 1 Notification 2026-27 Out for 284 Vacancies, Apply Online Starts",
+      "id": "defence-indian-air-force-afcat-2026-last-date-11-dec-379-vacancie-2026-12",
+      "title": "AFCAT 2026: Last Date 11 Dec, 379 Vacancies, Exam Date",
       "organization": "Indian Air Force",
       "sector": [
         "DEFENCE"
       ],
       "jobType": [
-        "OFFICER",
+        "OFFICER"
+      ],
+      "qualification": null,
+      "requiredLevel": null,
+      "disciplines": [
+        "ANY"
+      ],
+      "disciplineMode": "ANY",
+      "allowedLevels": [],
+      "location": [],
+      "isAllIndia": null,
+      "salary": null,
+      "vacancies": 379,
+      "applicationStart": "2026-11-12",
+      "applicationEnd": "2026-12-11",
+      "status": "OPEN",
+      "sourceUrl": "https://www.9curry.com/exams/afcat",
+      "officialUrl": null,
+      "sourceType": "UNKNOWN",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "minExperienceYears": null,
+      "experienceText": null
+    },
+    {
+      "id": "banking-national-bank-for-agriculture-and-rural-development-nabard-grade-a-notification-2026-apply-o-unknown",
+      "title": "NABARD Grade A Notification 2026, Apply Online Form For Assistant Manager Posts, Link Active Soon",
+      "organization": "NABARD",
+      "sector": [
+        "BANKING"
+      ],
+      "jobType": [
+        "OFFICER"
+      ],
+      "qualification": "Graduation",
+      "requiredLevel": "BACHELOR",
+      "disciplines": [
+        "ANY"
+      ],
+      "disciplineMode": "ANY",
+      "allowedLevels": [
+        "BACHELOR"
+      ],
+      "location": [
+        "All India"
+      ],
+      "isAllIndia": true,
+      "salary": null,
+      "vacancies": null,
+      "applicationStart": null,
+      "applicationEnd": null,
+      "status": "UNKNOWN_DEADLINE",
+      "sourceUrl": "https://testbook.com/news/nabard-grade-a-notification-2026",
+      "officialUrl": "https://nabard.org",
+      "sourceType": "AGGREGATOR",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "minExperienceYears": null,
+      "experienceText": null
+    },
+    {
+      "id": "psu-indian-oil-corporation-limited-iocl-iocl-je-recruitment-2026-out-apply-onlin-2026-12",
+      "title": "IOCL JE Recruitment 2026 Out, Apply Online Starts on 3rd December",
+      "organization": "Indian Oil Corporation Limited (IOCL)",
+      "sector": [
+        "PSU"
+      ],
+      "jobType": [
+        "TECHNICAL"
+      ],
+      "qualification": "Diploma in Engineering",
+      "requiredLevel": "DIPLOMA",
+      "disciplines": [
+        "ENG"
+      ],
+      "disciplineMode": "SPECIFIC",
+      "allowedLevels": [
+        "DIPLOMA"
+      ],
+      "location": [
+        "India"
+      ],
+      "isAllIndia": null,
+      "salary": {
+        "text": "₹30,000 to ₹1,20,000",
+        "minMonthly": 30000
+      },
+      "vacancies": null,
+      "applicationStart": "2026-12-03",
+      "applicationEnd": "2026-12-31",
+      "status": "OPEN",
+      "sourceUrl": "https://www.adda247.com/engineering-jobs/iocl-je-recruitment-2026",
+      "officialUrl": null,
+      "sourceType": "AGGREGATOR",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "minExperienceYears": null,
+      "experienceText": null
+    },
+    {
+      "id": "psu-indian-oil-corporation-limited-iocl-recruitment-2026-1-201-vacancies-ap-2026-12",
+      "title": "IOCL Recruitment 2026: 1,201 Vacancies, Apply Online",
+      "organization": "Indian Oil Corporation Limited",
+      "sector": [
+        "PSU"
+      ],
+      "jobType": [
+        "TECHNICAL",
+        "IT"
+      ],
+      "qualification": null,
+      "requiredLevel": null,
+      "disciplines": [
+        "ANY"
+      ],
+      "disciplineMode": "ANY",
+      "allowedLevels": [],
+      "location": [
+        "Barauni",
+        "Eastern Region",
+        "Guwahati"
+      ],
+      "isAllIndia": null,
+      "salary": null,
+      "vacancies": 1201,
+      "applicationStart": null,
+      "applicationEnd": "2026-12-31",
+      "status": "OPEN",
+      "sourceUrl": "https://www.9curry.com/organizations/indian-oil-corporation-limited",
+      "officialUrl": null,
+      "sourceType": "UNKNOWN",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "minExperienceYears": null,
+      "experienceText": null
+    },
+    {
+      "id": "psu-bhel-bhel-recruitment-2026-notification-out-f-2026-12",
+      "title": "BHEL Recruitment 2026: Notification Out for 415 Engineer & Supervisor Trainee Posts; Check Vacancy Here",
+      "organization": "BHEL",
+      "sector": [
+        "PSU"
+      ],
+      "jobType": [
         "TECHNICAL"
       ],
       "qualification": null,
+      "requiredLevel": "BACHELOR",
+      "disciplines": [],
+      "disciplineMode": "UNKNOWN",
+      "allowedLevels": [],
+      "location": [
+        "All India"
+      ],
+      "isAllIndia": true,
+      "salary": {
+        "text": "Engineer/Executive Trainee (E1 Grade): ₹60,000 – ₹1,80,000 (Approx. ₹12 LPA CTC); Supervisor Trainee (S1 Grade): ₹33,500 – ₹1,20,000 (Approx. ₹7.5 LPA CTC)",
+        "minMonthly": 33500
+      },
+      "vacancies": 415,
+      "applicationStart": "2026-11-25",
+      "applicationEnd": "2026-12-28",
+      "status": "OPEN",
+      "sourceUrl": "https://www.jagranjosh.com/articles/bhel-recruitment-2026-notification-out-for-engineer-supervisor-trainee-posts-check-vacancy-and-other-detail-here-1800019614-1",
+      "officialUrl": null,
+      "sourceType": "UNKNOWN",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "minExperienceYears": 0.0,
+      "experienceText": null
+    },
+    {
+      "id": "psu-gail-gail-executive-trainee-recruitment-2026--2027-03",
+      "title": "GAIL Executive Trainee Recruitment 2026 - Apply Online",
+      "organization": "GAIL",
+      "sector": [
+        "PSU"
+      ],
+      "jobType": [
+        "TECHNICAL"
+      ],
+      "qualification": "GATE-2027 marks only",
       "requiredLevel": null,
       "disciplines": [
         "ANY"
@@ -243,66 +308,29 @@
       "location": [],
       "isAllIndia": true,
       "salary": null,
-      "vacancies": 284,
-      "applicationStart": "2026-11-12",
-      "applicationEnd": "2026-12-11",
-      "status": "OPEN",
-      "sourceUrl": "https://www.adda247.com/exams/defence/afcat-1-notification-2026",
-      "officialUrl": null,
-      "sourceType": "AGGREGATOR",
-      "notificationNumber": null,
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
-      "minExperienceYears": null,
-      "experienceText": null
-    },
-    {
-      "id": "banking-nabard-nabard-grade-a-notification-2026-out-che-unknown",
-      "title": "NABARD Grade A Notification 2026 Out: Check Official Link",
-      "organization": "NABARD",
-      "sector": [
-        "BANKING"
-      ],
-      "jobType": [
-        "OFFICER"
-      ],
-      "qualification": "Degree in Agriculture, Engineering, Finance, Statistics, Computer Science, Forestry, or Fisheries",
-      "requiredLevel": "BACHELOR",
-      "disciplines": [
-        "ENG_CSE",
-        "MGMT",
-        "AGRI",
-        "SCI"
-      ],
-      "disciplineMode": "SPECIFIC",
-      "allowedLevels": [
-        "BACHELOR"
-      ],
-      "location": [],
-      "isAllIndia": null,
-      "salary": null,
       "vacancies": null,
-      "applicationStart": null,
-      "applicationEnd": null,
-      "status": "UNKNOWN_DEADLINE",
-      "sourceUrl": "https://www.mahendras.org/blogs/nabard-grade-a-officer-2026-27-notification-recruitment-overview-vaccancy-details",
+      "applicationStart": "2027-02-17",
+      "applicationEnd": "2027-03-18",
+      "status": "ANNOUNCED",
+      "sourceUrl": "https://www.freejobalert.com/articles/gail-executive-trainee-recruitment-2026-apply-online-3065746",
       "officialUrl": null,
       "sourceType": "AGGREGATOR",
       "notificationNumber": null,
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "psu-bharat-heavy-electricals-limited-bhel-bhel-trainee-2026-415-posts-apply-by-28--2026-12",
-      "title": "BHEL Trainee 2026: 415 Posts, Apply by 28 December",
-      "organization": "Bharat Heavy Electricals Limited (BHEL)",
+      "id": "psu-nhpc-limited-nhpc-trainee-engineer-recruitment-2026-a-2026-12",
+      "title": "NHPC Trainee Engineer Recruitment 2026: Apply Online Begins for 250 Vacancies, Check Eligibility Here",
+      "organization": "NHPC Limited",
       "sector": [
         "PSU"
       ],
       "jobType": [
-        "TECHNICAL"
+        "TECHNICAL",
+        "OFFICER"
       ],
       "qualification": null,
       "requiredLevel": null,
@@ -312,126 +340,21 @@
       "location": [],
       "isAllIndia": null,
       "salary": {
-        "text": "Rs. 3,00,000 for a minimum period of 3 years (excluding training).",
-        "minMonthly": null
+        "text": "Rs. 50,000–1,60,000",
+        "minMonthly": 50000
       },
-      "vacancies": 415,
-      "applicationStart": "2026-11-25",
-      "applicationEnd": "2026-12-28",
-      "status": "OPEN",
-      "sourceUrl": "https://www.karmasandhan.com/bhel-recruitment-trainee",
-      "officialUrl": null,
-      "sourceType": "UNKNOWN",
-      "notificationNumber": null,
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
-      "minExperienceYears": null,
-      "experienceText": null
-    },
-    {
-      "id": "psu-bharat-heavy-electricals-ltd-bhel-bhel-recruitment-2026-latest-notificatio-unknown",
-      "title": "BHEL Recruitment 2026: Latest Notifications & Vacancy Updates - MySarkariNaukri",
-      "organization": "Bharat Heavy Electricals Ltd (BHEL)",
-      "sector": [
-        "PSU"
-      ],
-      "jobType": [],
-      "qualification": null,
-      "requiredLevel": null,
-      "disciplines": [],
-      "disciplineMode": "UNKNOWN",
-      "allowedLevels": [],
-      "location": [
-        "Ranipet",
-        "New Delhi",
-        "Bangalore"
-      ],
-      "isAllIndia": false,
-      "salary": null,
-      "vacancies": null,
-      "applicationStart": null,
-      "applicationEnd": null,
-      "status": "UNKNOWN_DEADLINE",
-      "sourceUrl": "https://www.mysarkarinaukri.com/find/bhel-jobs",
-      "officialUrl": null,
-      "sourceType": "UNKNOWN",
-      "notificationNumber": null,
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
-      "minExperienceYears": null,
-      "experienceText": null
-    },
-    {
-      "id": "psu-nhpc-limited-nhpc-recruitment-2026-notification-out-f-2026-12",
-      "title": "NHPC Recruitment 2026 Notification Out for 250 Trainee Engineer Posts; Check Eligibility & Apply Online Date",
-      "organization": "NHPC Limited",
-      "sector": [
-        "PSU"
-      ],
-      "jobType": [
-        "TECHNICAL",
-        "OFFICER"
-      ],
-      "qualification": "Valid GATE-2025 or GATE-2026 score is mandatory",
-      "requiredLevel": null,
-      "disciplines": [
-        "ANY"
-      ],
-      "disciplineMode": "ANY",
-      "allowedLevels": [],
-      "location": [],
-      "isAllIndia": null,
-      "salary": null,
       "vacancies": 250,
       "applicationStart": "2026-11-27",
       "applicationEnd": "2026-12-26",
       "status": "OPEN",
-      "sourceUrl": "https://www.jagranjosh.com/articles/nhpc-recruitment-2026-notification-out-for-trainee-engineer-posts-check-eligibility-vacancy-and-other-details-1800019676-1",
+      "sourceUrl": "https://www.jagranjosh.com/articles/nhpc-trainee-engineer-recruitment-2026-apply-online-begins-for-250-vacancies-check-eligibility-here-1800019804-1",
       "officialUrl": "https://nhpcindia.com",
       "sourceType": "UNKNOWN",
-      "notificationNumber": "09/2026",
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
+      "notificationNumber": "NH/Talent Acquisition/07/2026 & 09/2026",
+      "discoveredAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-03T21:43:50Z",
       "minExperienceYears": null,
       "experienceText": null
-    },
-    {
-      "id": "psu-indian-railway-catering-and-tourism-corporation-irctc-irctc-jobs-vacancy-2026-apply-indian-rai-unknown",
-      "title": "IRCTC Jobs Vacancy 2026 - Apply Indian Railway Catering And Tourism Corporation Limited Recruitment",
-      "organization": "Indian Railway Catering and Tourism Corporation (IRCTC)",
-      "sector": [
-        "PSU"
-      ],
-      "jobType": [
-        "TECHNICAL"
-      ],
-      "qualification": "ITI, Graduates",
-      "requiredLevel": "ITI",
-      "disciplines": [
-        "ANY"
-      ],
-      "disciplineMode": "ANY",
-      "allowedLevels": [
-        "ITI"
-      ],
-      "location": [
-        "West Zone",
-        "East Zone"
-      ],
-      "isAllIndia": false,
-      "salary": null,
-      "vacancies": null,
-      "applicationStart": "2026-10-09",
-      "applicationEnd": null,
-      "status": "UNKNOWN_DEADLINE",
-      "sourceUrl": "https://railway.20govt.com/irctc-recruitment-vacancy-apply-online",
-      "officialUrl": null,
-      "sourceType": "UNKNOWN",
-      "notificationNumber": null,
-      "discoveredAt": "2026-11-30",
-      "lastVerifiedAt": "2026-11-30T03:41:49Z",
-      "minExperienceYears": 0.0,
-      "experienceText": "Freshers"
     }
   ]
 }
