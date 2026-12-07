@@ -1,8 +1,41 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:43:50Z",
-  "sourceRun": "govjobs-catalog-2026-12-03-live-scheduled",
+  "generatedAt": "2026-12-07T03:47:06Z",
+  "sourceRun": "govjobs-catalog-2026-12-07-live-scheduled",
   "jobs": [
+    {
+      "id": "state-bihar-public-service-commission-bpsc-bpsc-aedo-online-form-2026-apply-online--2026-12",
+      "title": "BPSC AEDO Online Form 2026, Apply Online for 935 Vacancies",
+      "organization": "Bihar Public Service Commission (BPSC)",
+      "sector": [
+        "STATE"
+      ],
+      "jobType": [
+        "OFFICER"
+      ],
+      "qualification": null,
+      "requiredLevel": "BACHELOR",
+      "disciplines": [],
+      "disciplineMode": "UNKNOWN",
+      "allowedLevels": [],
+      "location": [
+        "Bihar"
+      ],
+      "isAllIndia": null,
+      "salary": null,
+      "vacancies": 935,
+      "applicationStart": "2026-12-01",
+      "applicationEnd": "2026-12-31",
+      "status": "OPEN",
+      "sourceUrl": "https://testbook.com/news/bpsc-aedo-online-form-2026",
+      "officialUrl": null,
+      "sourceType": "AGGREGATOR",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
+      "minExperienceYears": null,
+      "experienceText": null
+    },
     {
       "id": "ssc-ssc-ssc-mts-recruitment-2026-apply-online-va-unknown",
       "title": "SSC MTS Recruitment 2026: Apply Online, Vacancy & Eligibility",
@@ -32,8 +65,8 @@
       "officialUrl": null,
       "sourceType": "UNKNOWN",
       "notificationNumber": null,
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
       "minExperienceYears": null,
       "experienceText": null
     },
@@ -49,8 +82,10 @@
       ],
       "qualification": null,
       "requiredLevel": null,
-      "disciplines": [],
-      "disciplineMode": "UNKNOWN",
+      "disciplines": [
+        "ANY"
+      ],
+      "disciplineMode": "ANY",
       "allowedLevels": [],
       "location": [],
       "isAllIndia": null,
@@ -63,22 +98,84 @@
       "officialUrl": null,
       "sourceType": "UNKNOWN",
       "notificationNumber": "06/2026",
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "railway-org-railway-rrc-nr-delhi-apprentice-recruitm-2026-12",
-      "title": "Railway RRC NR Delhi Apprentice Recruitment 2026 Online Form Live: 4651 Posts Apply Now",
-      "organization": null,
+      "id": "ssc-staff-selection-commission-ssc-ssc-grade-c-stenographer-ldce-recruitmen-2026-12",
+      "title": "SSC Grade C Stenographer (LDCE) Recruitment 2026 – Apply for 320 Posts",
+      "organization": "Staff Selection Commission",
+      "sector": [
+        "SSC"
+      ],
+      "jobType": [
+        "CLERICAL"
+      ],
+      "qualification": null,
+      "requiredLevel": null,
+      "disciplines": [],
+      "disciplineMode": "UNKNOWN",
+      "allowedLevels": [],
+      "location": [
+        "Delhi-NCR"
+      ],
+      "isAllIndia": false,
+      "salary": null,
+      "vacancies": 320,
+      "applicationStart": "2026-11-17",
+      "applicationEnd": "2026-12-08",
+      "status": "OPEN",
+      "sourceUrl": "https://www.freejobalert.com/articles/ssc-grade-c-stenographer-ldce-recruitment-2026-3081916",
+      "officialUrl": null,
+      "sourceType": "AGGREGATOR",
+      "notificationNumber": "4/12/2026-CONF-5",
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
+      "minExperienceYears": null,
+      "experienceText": null
+    },
+    {
+      "id": "ssc-staff-selection-commission-ssc-ssc-selection-post-exam-2026-recruitment-unknown",
+      "title": "SSC Selection Post Exam 2026, Recruitment, Exam Date, Apply Online",
+      "organization": "Staff Selection Commission",
+      "sector": [
+        "SSC"
+      ],
+      "jobType": [],
+      "qualification": null,
+      "requiredLevel": null,
+      "disciplines": [],
+      "disciplineMode": "UNKNOWN",
+      "allowedLevels": [],
+      "location": [],
+      "isAllIndia": null,
+      "salary": null,
+      "vacancies": null,
+      "applicationStart": null,
+      "applicationEnd": null,
+      "status": "UNKNOWN_DEADLINE",
+      "sourceUrl": "https://www.ixambee.com/exams/ssc-selection-post",
+      "officialUrl": null,
+      "sourceType": "UNKNOWN",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
+      "minExperienceYears": null,
+      "experienceText": null
+    },
+    {
+      "id": "railway-railway-recruitment-cell-rrc-northern-railway-railway-rrc-nr-apprentice-recruitment-20-2026-12",
+      "title": "Railway RRC NR Apprentice Recruitment 2026 Out for 4,651 Posts, Apply Online",
+      "organization": "Railway Recruitment Cell (RRC), Northern Railway",
       "sector": [
         "RAILWAY"
       ],
       "jobType": [
         "TECHNICAL"
       ],
-      "qualification": "Passed Class 10th (High School) with 50% Marks with ITI in Related Trade.",
+      "qualification": "10th Pass (Minimum 50% Marks) + ITI in Relevant Trade",
       "requiredLevel": "CLASS_10",
       "disciplines": [],
       "disciplineMode": "UNKNOWN",
@@ -86,60 +183,63 @@
         "ITI",
         "CLASS_10"
       ],
-      "location": [
-        "Delhi"
-      ],
-      "isAllIndia": false,
+      "location": [],
+      "isAllIndia": null,
       "salary": null,
       "vacancies": 4651,
       "applicationStart": "2026-11-11",
       "applicationEnd": "2026-12-11",
       "status": "OPEN",
-      "sourceUrl": "https://www.resultbharat.com/RRC-NR-Delhi-Apprentice-2026.html",
+      "sourceUrl": "https://www.freejobalert.com/articles/rrc-nr-recruitment-2026-act-apprentice-3079404",
       "officialUrl": null,
-      "sourceType": "UNKNOWN",
-      "notificationNumber": null,
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "sourceType": "AGGREGATOR",
+      "notificationNumber": "RRC/NR/03/2026/Act Apprentice",
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "defence-indian-air-force-afcat-2026-last-date-11-dec-379-vacancie-2026-12",
-      "title": "AFCAT 2026: Last Date 11 Dec, 379 Vacancies, Exam Date",
-      "organization": "Indian Air Force",
+      "id": "defence-indian-air-force-iaf-indian-air-force-afcat-01-2027-recruitme-2026-12",
+      "title": "Indian Air Force AFCAT 01/2027 Recruitment 2026 – Apply Online for Flying and Ground Duty Branches | Last Date…",
+      "organization": "Indian Air Force (IAF)",
       "sector": [
         "DEFENCE"
       ],
       "jobType": [
         "OFFICER"
       ],
-      "qualification": null,
-      "requiredLevel": null,
+      "qualification": "As per Branch (Degree / Engineering)",
+      "requiredLevel": "BACHELOR",
       "disciplines": [
-        "ANY"
+        "ENG"
       ],
-      "disciplineMode": "ANY",
-      "allowedLevels": [],
+      "disciplineMode": "SPECIFIC",
+      "allowedLevels": [
+        "BACHELOR"
+      ],
       "location": [],
       "isAllIndia": null,
-      "salary": null,
-      "vacancies": 379,
+      "salary": {
+        "text": "Level-10 (₹56,100 – ₹1,77,500) + MSP",
+        "minMonthly": 56100
+      },
+      "vacancies": null,
       "applicationStart": "2026-11-12",
       "applicationEnd": "2026-12-11",
       "status": "OPEN",
-      "sourceUrl": "https://www.9curry.com/exams/afcat",
+      "sourceUrl": "https://www.indgovtjobs.in/2026/11/iaf-afcat-recruitment-2027.html",
       "officialUrl": null,
       "sourceType": "UNKNOWN",
       "notificationNumber": null,
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "banking-national-bank-for-agriculture-and-rural-development-nabard-grade-a-notification-2026-apply-o-unknown",
-      "title": "NABARD Grade A Notification 2026, Apply Online Form For Assistant Manager Posts, Link Active Soon",
+      "id": "banking-nabard-nabard-grade-a-notification-2026-out-che-unknown",
+      "title": "NABARD Grade A Notification 2026 Out: Check Official Link",
       "organization": "NABARD",
       "sector": [
         "BANKING"
@@ -147,114 +247,37 @@
       "jobType": [
         "OFFICER"
       ],
-      "qualification": "Graduation",
+      "qualification": "Degree in relevant discipline (Agriculture, Engineering, Finance, Statistics, Computer Science, Forestry, Fisheries)",
       "requiredLevel": "BACHELOR",
       "disciplines": [
-        "ANY"
+        "ENG_CSE",
+        "MGMT",
+        "AGRI",
+        "SCI"
       ],
-      "disciplineMode": "ANY",
+      "disciplineMode": "SPECIFIC",
       "allowedLevels": [
         "BACHELOR"
       ],
-      "location": [
-        "All India"
-      ],
-      "isAllIndia": true,
+      "location": [],
+      "isAllIndia": null,
       "salary": null,
       "vacancies": null,
       "applicationStart": null,
       "applicationEnd": null,
       "status": "UNKNOWN_DEADLINE",
-      "sourceUrl": "https://testbook.com/news/nabard-grade-a-notification-2026",
-      "officialUrl": "https://nabard.org",
-      "sourceType": "AGGREGATOR",
-      "notificationNumber": null,
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
-      "minExperienceYears": null,
-      "experienceText": null
-    },
-    {
-      "id": "psu-indian-oil-corporation-limited-iocl-iocl-je-recruitment-2026-out-apply-onlin-2026-12",
-      "title": "IOCL JE Recruitment 2026 Out, Apply Online Starts on 3rd December",
-      "organization": "Indian Oil Corporation Limited (IOCL)",
-      "sector": [
-        "PSU"
-      ],
-      "jobType": [
-        "TECHNICAL"
-      ],
-      "qualification": "Diploma in Engineering",
-      "requiredLevel": "DIPLOMA",
-      "disciplines": [
-        "ENG"
-      ],
-      "disciplineMode": "SPECIFIC",
-      "allowedLevels": [
-        "DIPLOMA"
-      ],
-      "location": [
-        "India"
-      ],
-      "isAllIndia": null,
-      "salary": {
-        "text": "₹30,000 to ₹1,20,000",
-        "minMonthly": 30000
-      },
-      "vacancies": null,
-      "applicationStart": "2026-12-03",
-      "applicationEnd": "2026-12-31",
-      "status": "OPEN",
-      "sourceUrl": "https://www.adda247.com/engineering-jobs/iocl-je-recruitment-2026",
+      "sourceUrl": "https://www.mahendras.org/blogs/nabard-grade-a-officer-2026-27-notification-recruitment-overview-vaccancy-details",
       "officialUrl": null,
       "sourceType": "AGGREGATOR",
       "notificationNumber": null,
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "psu-indian-oil-corporation-limited-iocl-recruitment-2026-1-201-vacancies-ap-2026-12",
-      "title": "IOCL Recruitment 2026: 1,201 Vacancies, Apply Online",
-      "organization": "Indian Oil Corporation Limited",
-      "sector": [
-        "PSU"
-      ],
-      "jobType": [
-        "TECHNICAL",
-        "IT"
-      ],
-      "qualification": null,
-      "requiredLevel": null,
-      "disciplines": [
-        "ANY"
-      ],
-      "disciplineMode": "ANY",
-      "allowedLevels": [],
-      "location": [
-        "Barauni",
-        "Eastern Region",
-        "Guwahati"
-      ],
-      "isAllIndia": null,
-      "salary": null,
-      "vacancies": 1201,
-      "applicationStart": null,
-      "applicationEnd": "2026-12-31",
-      "status": "OPEN",
-      "sourceUrl": "https://www.9curry.com/organizations/indian-oil-corporation-limited",
-      "officialUrl": null,
-      "sourceType": "UNKNOWN",
-      "notificationNumber": null,
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
-      "minExperienceYears": null,
-      "experienceText": null
-    },
-    {
-      "id": "psu-bhel-bhel-recruitment-2026-notification-out-f-2026-12",
-      "title": "BHEL Recruitment 2026: Notification Out for 415 Engineer & Supervisor Trainee Posts; Check Vacancy Here",
+      "id": "psu-bhel-bhel-recruitment-2026-apply-online-for-4-2026-12",
+      "title": "BHEL Recruitment 2026: Apply Online for 415 Trainee Posts",
       "organization": "BHEL",
       "sector": [
         "PSU"
@@ -262,74 +285,111 @@
       "jobType": [
         "TECHNICAL"
       ],
-      "qualification": null,
+      "qualification": "Candidates with a full-time Bachelor’s degree in Engineering/Technology or a five-year integrated Master’s or Dual Degree in the relevant discipline. CA/CMA holders can apply for Finance and Post Graduates/MBA in HR can apply for HR posts.",
       "requiredLevel": "BACHELOR",
-      "disciplines": [],
-      "disciplineMode": "UNKNOWN",
-      "allowedLevels": [],
-      "location": [
-        "All India"
+      "disciplines": [
+        "ENG",
+        "MGMT"
       ],
-      "isAllIndia": true,
-      "salary": {
-        "text": "Engineer/Executive Trainee (E1 Grade): ₹60,000 – ₹1,80,000 (Approx. ₹12 LPA CTC); Supervisor Trainee (S1 Grade): ₹33,500 – ₹1,20,000 (Approx. ₹7.5 LPA CTC)",
-        "minMonthly": 33500
-      },
+      "disciplineMode": "SPECIFIC",
+      "allowedLevels": [
+        "MASTER",
+        "BACHELOR"
+      ],
+      "location": [],
+      "isAllIndia": null,
+      "salary": null,
       "vacancies": 415,
       "applicationStart": "2026-11-25",
       "applicationEnd": "2026-12-28",
       "status": "OPEN",
-      "sourceUrl": "https://www.jagranjosh.com/articles/bhel-recruitment-2026-notification-out-for-engineer-supervisor-trainee-posts-check-vacancy-and-other-detail-here-1800019614-1",
+      "sourceUrl": "https://www.madeeasy.in/blog/bhel-recruitment",
       "officialUrl": null,
       "sourceType": "UNKNOWN",
       "notificationNumber": null,
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
-      "minExperienceYears": 0.0,
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
+      "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "psu-gail-gail-executive-trainee-recruitment-2026--2027-03",
-      "title": "GAIL Executive Trainee Recruitment 2026 - Apply Online",
-      "organization": "GAIL",
+      "id": "psu-gail-india-limited-gail-executive-trainee-recruitment-2026--2027-03",
+      "title": "GAIL Executive Trainee Recruitment 2026 – Apply Online",
+      "organization": "GAIL India Limited",
       "sector": [
         "PSU"
       ],
-      "jobType": [
-        "TECHNICAL"
-      ],
-      "qualification": "GATE-2027 marks only",
-      "requiredLevel": null,
+      "jobType": [],
+      "qualification": "B.E/B.Tech",
+      "requiredLevel": "BACHELOR",
       "disciplines": [
-        "ANY"
+        "ENG"
       ],
-      "disciplineMode": "ANY",
-      "allowedLevels": [],
+      "disciplineMode": "SPECIFIC",
+      "allowedLevels": [
+        "BACHELOR"
+      ],
       "location": [],
-      "isAllIndia": true,
+      "isAllIndia": null,
       "salary": null,
       "vacancies": null,
       "applicationStart": "2027-02-17",
       "applicationEnd": "2027-03-18",
       "status": "ANNOUNCED",
-      "sourceUrl": "https://www.freejobalert.com/articles/gail-executive-trainee-recruitment-2026-apply-online-3065746",
+      "sourceUrl": "https://24x7jobalerts.com/jobs/gail-executive-trainee-recruitment-2026-apply-online-c47cd667-e8dd-4b42-8ec4-956cd5cf5f66",
       "officialUrl": null,
-      "sourceType": "AGGREGATOR",
-      "notificationNumber": null,
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "sourceType": "UNKNOWN",
+      "notificationNumber": "GAIL/OPEN/ET/1/2026",
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
       "minExperienceYears": null,
       "experienceText": null
     },
     {
-      "id": "psu-nhpc-limited-nhpc-trainee-engineer-recruitment-2026-a-2026-12",
-      "title": "NHPC Trainee Engineer Recruitment 2026: Apply Online Begins for 250 Vacancies, Check Eligibility Here",
-      "organization": "NHPC Limited",
+      "id": "psu-bel-bel-recruitment-2026-apply-online-for-23-2026-12",
+      "title": "BEL Recruitment 2026 – Apply Online for 23 Field Operation Engineer, Project Engineer and More Posts",
+      "organization": "BEL",
       "sector": [
         "PSU"
       ],
       "jobType": [
         "TECHNICAL",
+        "FIELD"
+      ],
+      "qualification": null,
+      "requiredLevel": null,
+      "disciplines": [],
+      "disciplineMode": "UNKNOWN",
+      "allowedLevels": [],
+      "location": [
+        "Uttar Pradesh"
+      ],
+      "isAllIndia": null,
+      "salary": {
+        "text": "Rs. 90,000 / Rs. 70,000 / Rs. 50,000 per month (1st year, all-inclusive consolidated)",
+        "minMonthly": 50000
+      },
+      "vacancies": 23,
+      "applicationStart": "2026-11-24",
+      "applicationEnd": "2026-12-09",
+      "status": "OPEN",
+      "sourceUrl": "https://www.freejobalert.com/articles/bel-recruitment-2026-apply-online-for-23-field-operation-engineer-project-engineer-and-more-posts-3084034",
+      "officialUrl": null,
+      "sourceType": "AGGREGATOR",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
+      "minExperienceYears": null,
+      "experienceText": null
+    },
+    {
+      "id": "psu-nhpc-nhpc-trainee-officer-recruitment-2026-ap-2026-12",
+      "title": "NHPC Trainee Officer Recruitment 2026 – Apply Online for 44 HR, PR and Law Posts",
+      "organization": "NHPC",
+      "sector": [
+        "PSU"
+      ],
+      "jobType": [
         "OFFICER"
       ],
       "qualification": null,
@@ -340,19 +400,19 @@
       "location": [],
       "isAllIndia": null,
       "salary": {
-        "text": "Rs. 50,000–1,60,000",
-        "minMonthly": 50000
+        "text": "Approximately Rs. 16–17 Lakh",
+        "minMonthly": null
       },
-      "vacancies": 250,
+      "vacancies": 44,
       "applicationStart": "2026-11-27",
       "applicationEnd": "2026-12-26",
       "status": "OPEN",
-      "sourceUrl": "https://www.jagranjosh.com/articles/nhpc-trainee-engineer-recruitment-2026-apply-online-begins-for-250-vacancies-check-eligibility-here-1800019804-1",
+      "sourceUrl": "https://www.freejobalert.com/articles/nhpc-trainee-officer-recruitment-2026-3084348",
       "officialUrl": "https://nhpcindia.com",
-      "sourceType": "UNKNOWN",
-      "notificationNumber": "NH/Talent Acquisition/07/2026 & 09/2026",
-      "discoveredAt": "2026-12-03",
-      "lastVerifiedAt": "2026-12-03T21:43:50Z",
+      "sourceType": "AGGREGATOR",
+      "notificationNumber": null,
+      "discoveredAt": "2026-12-07",
+      "lastVerifiedAt": "2026-12-07T03:47:06Z",
       "minExperienceYears": null,
       "experienceText": null
     }
